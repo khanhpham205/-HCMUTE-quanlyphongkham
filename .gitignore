@@ -4,5 +4,4 @@ dist/
 build/
 .next/
 .env
-.env.*
 EOF
