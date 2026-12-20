@@ -6,7 +6,11 @@ async function bootstrap() {
     const app = await NestFactory.create(AppModule);
     app.setGlobalPrefix('api');
     app.enableCors({
-        origin: process.env.FRONTEND_URL ?? 'http://localhost:3000',
+        origin: [
+            'https://quanlyphongkhamfe.vercel.app',
+            'http://localhost:3000',
+        ],
+        credentials: true,
     });
     // app.useGlobalPipes(
     //     new ValidationPipe({
